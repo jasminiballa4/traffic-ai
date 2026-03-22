@@ -1,0 +1,9 @@
+Hour,Vehicles,Predicted Green,AI Action
+8,10,14.67,Reduce
+9,20,14.07,Reduce
+10,35,30.99,Normal
+11,60,30.95,Normal
+12,100,53.07,Extend
+13,80,54.96,Extend
+14,40,29.46,Normal
+15,15,14.09,Reduce

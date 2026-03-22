@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic AI 🚦</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+
+    <h1>🚦 Traffic Signal Prediction</h1>
+
+    <form action="/predict-form" method="post">
+        <label>Day (0-6):</label><br>
+        <input type="number" name="day" required><br><br>
+
+        <label>Hour (0-23):</label><br>
+        <input type="number" name="hour" required><br><br>
+
+        <label>Vehicles per minute:</label><br>
+        <input type="number" name="vehicles" required><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if result %}
+        <h2>🚦 Recommended Green Time: {{ result }} seconds</h2>
+    {% endif %}
+
+</body>
+</html>
